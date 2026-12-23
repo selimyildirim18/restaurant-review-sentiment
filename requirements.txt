@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+neattext
+wordcloud
+textblob
+nltk
+scikit-learn
+tensorflow
+jupyter
